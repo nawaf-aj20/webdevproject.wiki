@@ -5,7 +5,6 @@ Welcome to the Flight Booking System wiki! Here you'll find detailed information
 ## Table of Contents
 - [Overview](#overview)
 - [Flow Chart](#flow-chart)
-- [Setup](#setup)
 - [Technologies Used](#technologies-used)
 - [Goals](#goals)
 - [Screenshots](#screenshots)
